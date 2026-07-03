@@ -1,0 +1,117 @@
+/* Custom Premium Styles for Streamlit App */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+
+/* Global Font Override */
+html, body, [class*="css"], .stApp {
+    font-family: 'Outfit', sans-serif !important;
+}
+
+/* Glassmorphism Metric Cards */
+.metric-card {
+    background: rgba(32, 32, 36, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 12px;
+    padding: 18px;
+    margin-bottom: 12px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(8px);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(0, 255, 157, 0.3); /* Neon green highlight */
+}
+
+.metric-title {
+    color: #8C8C9A;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 6px;
+}
+
+.metric-value {
+    color: #FFFFFF;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+/* Connection Badges */
+.status-badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+    border: 1px solid transparent;
+}
+
+.status-connected {
+    background-color: rgba(0, 255, 157, 0.15);
+    color: #00FF9D;
+    border-color: rgba(0, 255, 157, 0.4);
+    box-shadow: 0 0 10px rgba(0, 255, 157, 0.2);
+}
+
+.status-disconnected {
+    background-color: rgba(255, 77, 77, 0.15);
+    color: #FF4D4D;
+    border-color: rgba(255, 77, 77, 0.4);
+    box-shadow: 0 0 10px rgba(255, 77, 77, 0.2);
+}
+
+/* Image Results Card */
+.result-card {
+    background: #1A1A1E;
+    border-left: 4px solid #9D4EDD; /* Neon purple border */
+    border-radius: 4px 12px 12px 4px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Dominant Color Badges */
+.color-swatch-container {
+    display: flex;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.color-swatch {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    transition: transform 0.2s ease;
+}
+
+.color-swatch:hover {
+    transform: scale(1.15);
+}
+
+/* Custom Table View & Lists */
+.history-item {
+    background: #1E1E24;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Hover effects for action buttons */
+.stButton>button {
+    border-radius: 8px !important;
+    transition: all 0.3s ease !important;
+    font-weight: 600 !important;
+}
+
+/* Primary/Action Button styles (Streamlit Custom colors) */
+.stButton>button:hover {
+    box-shadow: 0 0 12px rgba(157, 78, 221, 0.4) !important;
+}

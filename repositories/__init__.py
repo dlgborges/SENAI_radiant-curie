@@ -1,0 +1,1 @@
+from repositories.analise_repository import AnaliseRepository
